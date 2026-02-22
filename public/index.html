@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Difficult Conversation Scripts — 25 Word-for-Word Scripts for Life's Hardest Talks</title>
+<meta name="description" content="Stop rehearsing in the shower. Get 25 word-for-word scripts for asking for a raise, breaking up, setting boundaries, and more. £11, instant download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0f;
+  --bg-card: #111118;
+  --bg-card-hover: #16161f;
+  --green: #22c55e;
+  --green-dark: #16a34a;
+  --green-glow: rgba(34,197,94,.15);
+  --text: #e4e4e7;
+  --text-muted: #a1a1aa;
+  --text-dim: #71717a;
+  --border: #27272a;
+  --mono: 'IBM Plex Mono', monospace;
+  --sans: 'Instrument Sans', -apple-system, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Layout */
+.container { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+section { padding: 5rem 0; }
+
+/* Typography */
+h1, h2, h3 { font-family: var(--mono); font-weight: 700; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15; }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 1rem; }
+h3 { font-size: 1.1rem; font-weight: 600; }
+
+/* Hero */
+.hero {
+  padding: 7rem 0 5rem;
+  text-align: center;
+}
+.hero-badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--green);
+  background: var(--green-glow);
+  border: 1px solid rgba(34,197,94,.25);
+  padding: .4rem 1rem;
+  border-radius: 100px;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.hero h1 { color: #fff; max-width: 720px; margin: 0 auto 1.5rem; }
+.hero h1 span { color: var(--green); }
+.hero p { font-size: 1.2rem; color: var(--text-muted); max-width: 540px; margin: 0 auto 2.5rem; }
+
+/* CTA Button */
+.cta-btn {
+  display: inline-block;
+  background: var(--green);
+  color: var(--bg);
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all .2s;
+}
+.cta-btn:hover { background: var(--green-dark); transform: translateY(-1px); }
+.cta-btn-sub { display: block; font-size: .8rem; color: var(--text-dim); margin-top: .75rem; }
+
+/* Problem Section */
+.problem { border-top: 1px solid var(--border); }
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+.problem-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+}
+.problem-item .emoji { font-size: 1.8rem; margin-bottom: 1rem; }
+.problem-item h3 { color: #fff; margin-bottom: .5rem; }
+.problem-item p { color: var(--text-muted); font-size: .95rem; }
+
+/* Preview Section */
+.previews { border-top: 1px solid var(--border); }
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.preview-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: border-color .2s;
+}
+.preview-card:hover { border-color: var(--green); }
+.preview-label {
+  font-family: var(--mono);
+  font-size: .75rem;
+  font-weight: 600;
+  color: var(--green);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin-bottom: .75rem;
+}
+.preview-card h3 { color: #fff; margin-bottom: 1rem; font-size: 1.05rem; }
+.preview-script {
+  background: rgba(34,197,94,.06);
+  border-left: 3px solid var(--green);
+  padding: 1rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+  font-size: .9rem;
+  color: var(--text);
+  line-height: 1.7;
+  font-style: italic;
+}
+.preview-script strong { font-style: normal; color: #fff; }
+
+/* Categories */
+.categories { border-top: 1px solid var(--border); }
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+.cat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color .2s;
+}
+.cat-card:hover { border-color: var(--green); }
+.cat-card .cat-icon { font-size: 1.6rem; margin-bottom: .75rem; }
+.cat-card h3 { color: #fff; margin-bottom: .75rem; font-size: 1rem; }
+.cat-card ul {
+  list-style: none;
+  font-size: .82rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+.cat-card li::before {
+  content: '→';
+  color: var(--green);
+  margin-right: .4rem;
+  font-family: var(--mono);
+}
+
+/* Pricing */
+.pricing {
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+.price-box {
+  max-width: 480px;
+  margin: 2.5rem auto 0;
+  background: var(--bg-card);
+  border: 2px solid var(--green);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+}
+.price-amount {
+  font-family: var(--mono);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+.price-amount small { font-size: 1rem; color: var(--text-muted); font-weight: 400; }
+.price-details {
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  font-size: .95rem;
+  color: var(--text-muted);
+}
+.price-details li { padding: .3rem 0; }
+.price-details li::before { content: '✓ '; color: var(--green); font-weight: 700; }
+
+/* FAQ */
+.faq { border-top: 1px solid var(--border); }
+.faq-list { max-width: 680px; margin: 2.5rem auto 0; }
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  padding: 1.5rem 0;
+}
+.faq-item summary {
+  font-family: var(--mono);
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-item summary::after { content: '+'; color: var(--green); font-size: 1.4rem; }
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { margin-top: 1rem; color: var(--text-muted); font-size: .95rem; }
+
+/* Footer CTA */
+.footer-cta {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding-bottom: 6rem;
+}
+.footer-cta h2 { color: #fff; }
+.footer-cta p { color: var(--text-muted); max-width: 480px; margin: 1rem auto 2rem; }
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+  text-align: center;
+  font-size: .82rem;
+  color: var(--text-dim);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  section { padding: 3.5rem 0; }
+  .hero { padding: 5rem 0 3.5rem; }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .preview-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">25 Scripts • Instant PDF Download</div>
+    <h1>Stop Rehearsing in the Shower.<br><span>Get the Script.</span></h1>
+    <p>Word-for-word scripts for asking for a raise, breaking up, setting boundaries, confronting a flatmate, and 21 more of life's hardest conversations.</p>
+    <form action="/create-checkout-session" method="POST">
+      <button type="submit" class="cta-btn">Get the Scripts — £11</button>
+    </form>
+    <span class="cta-btn-sub">Instant PDF download • 30-day money-back guarantee</span>
+  </div>
+</section>
+
+<!-- Problem -->
+<section class="problem">
+  <div class="container">
+    <h2>You know <em>what</em> to say.<br>You just don't know <em>how</em> to say it.</h2>
+    <div class="problem-grid">
+      <div class="problem-item">
+        <div class="emoji">🔁</div>
+        <h3>The Rehearsal Loop</h3>
+        <p>You've run the conversation 47 times in your head. In the shower. On the commute. At 2am. But when the moment comes — you freeze, soften, or say something you regret.</p>
+      </div>
+      <div class="problem-item">
+        <div class="emoji">😶</div>
+        <h3>The Avoidance Spiral</h3>
+        <p>So you put it off. Another week. Another month. The resentment builds. The problem gets worse. And you keep telling yourself "I'll do it when I find the right words."</p>
+      </div>
+      <div class="problem-item">
+        <div class="emoji">📝</div>
+        <h3>The Script Fixes It</h3>
+        <p>What if you had the exact words — tested, structured, and ready to use? An opening line, the key message, responses to pushback, and a clean close. That's what this is.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Previews -->
+<section class="previews">
+  <div class="container">
+    <h2>See what's inside</h2>
+    <p style="color:var(--text-muted);margin-bottom:.5rem;">Each script gives you the exact words. Here are real excerpts:</p>
+    <div class="preview-grid">
+      <div class="preview-card">
+        <div class="preview-label">Work — Script #1</div>
+        <h3>Asking for a Raise</h3>
+        <div class="preview-script">
+          <strong>Open with:</strong> "I'd like to talk about my compensation. I've been thinking about this carefully, and I want to have an honest conversation rather than let it become a frustration."<br><br>
+          <strong>Key message:</strong> "Over the past [timeframe], I've [specific contributions]. Based on the value I'm delivering and market rates, I'd like to discuss adjusting my salary to £[amount]."
+        </div>
+      </div>
+      <div class="preview-card">
+        <div class="preview-label">Relationships — Script #11</div>
+        <h3>The Breakup Conversation</h3>
+        <div class="preview-script">
+          <strong>Open with:</strong> "I need to talk to you about something important, and I want to be honest with you because I respect you."<br><br>
+          <strong>Key message:</strong> "I've given this a lot of thought, and I don't think this relationship is working for either of us anymore. That's not a reflection of your worth — it's about what I need."
+        </div>
+      </div>
+      <div class="preview-card">
+        <div class="preview-label">Money — Script #6</div>
+        <h3>Asking Someone to Pay You Back</h3>
+        <div class="preview-script">
+          <strong>Open with:</strong> "Hey — bit awkward but I wanted to mention the £[amount] from [thing]. Totally not a big deal, just want to square it up."<br><br>
+          <strong>If they deflect:</strong> "No stress at all. Could you do [date]? I'll send you my bank details so it's easy."
+        </div>
+      </div>
+      <div class="preview-card">
+        <div class="preview-label">Living — Script #16</div>
+        <h3>Confronting a Messy Flatmate</h3>
+        <div class="preview-script">
+          <strong>Open with:</strong> "Can we chat about the flat for a sec? Nothing dramatic — just want to make sure we're on the same page about keeping shared spaces tidy."<br><br>
+          <strong>Key message:</strong> "I find it hard to relax when the kitchen's messy for days. Could we agree on a simple rule — like cleaning up the same day?"
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="categories">
+  <div class="container">
+    <h2>25 scripts across 5 categories</h2>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-icon">💼</div>
+        <h3>Work</h3>
+        <ul>
+          <li>Asking for a raise</li>
+          <li>Declining extra work</li>
+          <li>Handing in your notice</li>
+          <li>Difficult colleague</li>
+          <li>Pushing back on your boss</li>
+        </ul>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">💰</div>
+        <h3>Money</h3>
+        <ul>
+          <li>Getting paid back</li>
+          <li>Splitting costs fairly</li>
+          <li>Saying "I can't afford that"</li>
+          <li>Negotiating a bill down</li>
+          <li>Telling a partner about debt</li>
+        </ul>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">❤️</div>
+        <h3>Relationships</h3>
+        <ul>
+          <li>The breakup conversation</li>
+          <li>Boundaries with parents</li>
+          <li>Confronting a friend</li>
+          <li>Asking for space</li>
+          <li>The "what are we?" talk</li>
+        </ul>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">🏠</div>
+        <h3>Living</h3>
+        <ul>
+          <li>Messy flatmate</li>
+          <li>Noise complaint</li>
+          <li>Negotiating with landlord</li>
+          <li>Asking guests to leave</li>
+          <li>Saying no to hosting</li>
+        </ul>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon">🧠</div>
+        <h3>Health & Life</h3>
+        <ul>
+          <li>Mental health at work</li>
+          <li>Asking for help</li>
+          <li>Saying no to drinks/drugs</li>
+          <li>Admitting you're not coping</li>
+          <li>Convincing a partner re: therapy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="pricing" id="buy">
+  <div class="container">
+    <h2>One PDF. Every awkward conversation. Handled.</h2>
+    <div class="price-box">
+      <div class="price-amount">£11 <small>one-time</small></div>
+      <ul class="price-details">
+        <li>25 word-for-word scripts</li>
+        <li>Opening lines, key messages & pushback responses</li>
+        <li>"What NOT to say" warnings</li>
+        <li>Quick-reference cheat sheet</li>
+        <li>Instant PDF download</li>
+        <li>30-day money-back guarantee</li>
+      </ul>
+      <form action="/create-checkout-session" method="POST">
+        <button type="submit" class="cta-btn">Get the Scripts — £11</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Is this therapy or professional advice?</summary>
+        <p>No. These are practical conversation scripts based on common communication frameworks. They're designed to help you find the right words, not replace professional support. If you're dealing with abuse, mental health crises, or legal disputes, please seek appropriate help.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What format is it in?</summary>
+        <p>It's a beautifully designed PDF, 60+ pages. You can read it on any device, print it out, or keep it on your phone for quick reference before a tough conversation.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I share it with friends?</summary>
+        <p>The licence is for one person. If your friends want a copy, send them the link — it's only £11 and they'll have their own forever.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What if it doesn't help me?</summary>
+        <p>You have a full 30-day money-back guarantee. If the scripts don't help, email us and you'll get a complete refund. No questions, no awkward conversation needed (ironic, we know).</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do I get the scripts immediately?</summary>
+        <p>Yes. After payment, you're redirected to a download page immediately. You'll also get an email receipt from Stripe with a link.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Will more scripts be added?</summary>
+        <p>We may release expansion packs in the future (workplace-specific, dating-specific, etc). If you've bought the original, you'll get first access and a discount.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Footer CTA -->
+<section class="footer-cta">
+  <div class="container">
+    <h2>Stop overthinking. Start talking.</h2>
+    <p>The conversation you've been avoiding? There's a script for that. Get all 25 and handle it today.</p>
+    <form action="/create-checkout-session" method="POST">
+      <button type="submit" class="cta-btn">Get the Scripts — £11</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Difficult Conversation Scripts. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

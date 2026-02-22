@@ -1,0 +1,12 @@
+{
+  "name": "difficult-conversation-scripts",
+  "version": "1.0.0",
+  "description": "Landing page + Stripe checkout for Difficult Conversation Scripts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}
